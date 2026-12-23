@@ -1,0 +1,1361 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Sura Keelani - Data Science and Artificial Intelligence Portfolio">
+
+    <title>Sura Keelani | Data Science & AI</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Animated Background -->
+    <canvas id="particle-canvas" aria-hidden="true"></canvas>
+
+    <!-- Navigation Bar -->
+    <header class="header">
+        <nav class="navbar" aria-label="Main navigation">
+
+            <a href="#home" class="logo">SK<span>.</span></a>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <button class="menu-toggle"
+                    id="menu-toggle"
+                    type="button"
+                    aria-label="Toggle navigation"
+                    aria-controls="nav-links"
+                    aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+
+            <div class="hero-content">
+
+                <div class="hero-label">
+                    <span class="status-dot"></span>
+                    HELLO, WORLD!
+                </div>
+
+                <h1>
+                    I'm Sura<br>
+                    <span class="gradient-text">Keelani.</span>
+                </h1>
+
+                <h2 class="hero-title">
+                    Data Science & Artificial Intelligence
+                </h2>
+
+                <div class="typing-container" aria-hidden="true">
+                    <span id="typing-text"></span>
+                    <span class="typing-cursor">|</span>
+                </div>
+
+                <p class="hero-description">
+                    Turning data into intelligence.
+                    Building technology with purpose.
+                    Exploring the intersection of artificial
+                    intelligence, innovation, and human potential.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="#projects" class="btn btn-primary">
+                        Explore Projects
+                        <span aria-hidden="true">&rarr;</span>
+                    </a>
+
+                    <a href="#contact" class="btn btn-secondary">
+                        Contact Me
+                    </a>
+
+                </div>
+
+                <div class="social-links">
+
+                    <a href="https://github.com/SURA-Keelani"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        GitHub
+                    </a>
+
+                </div>
+
+            </div>
+
+            <!-- Interactive 3D Neural Network -->
+            <div class="hero-visual">
+
+                <div class="visual-glow"></div>
+
+                <div id="neural-network"
+                     aria-hidden="true"></div>
+
+                <div class="floating-label label-ai">
+                    Artificial Intelligence
+                </div>
+
+                <div class="floating-label label-ml">
+                    Machine Learning
+                </div>
+
+                <div class="floating-label label-ds">
+                    Data Science
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Expertise Cards -->
+        <section class="expertise" aria-label="Areas of expertise">
+
+            <article class="expertise-card">
+                <span class="card-symbol">AI</span>
+                <div>
+                    <h3>Artificial Intelligence</h3>
+                    <p>Intelligent Systems</p>
+                </div>
+            </article>
+
+            <article class="expertise-card">
+                <span class="card-symbol">DS</span>
+                <div>
+                    <h3>Data Science</h3>
+                    <p>Data-Driven Insights</p>
+                </div>
+            </article>
+
+            <article class="expertise-card">
+                <span class="card-symbol">CV</span>
+                <div>
+                    <h3>Computer Vision</h3>
+                    <p>Visual Intelligence</p>
+                </div>
+            </article>
+
+        </section>
+
+        <!-- Future Sections -->
+        
+<!-- About Me Section -->
+<section id="about" class="section about-section">
+
+    <div class="section-heading">
+        <span class="section-tag">01 / ABOUT ME</span>
+
+        <h2>
+            Behind the
+            <span class="gradient-text">Intelligence.</span>
+        </h2>
+
+        <p>Get to know the person behind the technology.</p>
+    </div>
+
+    <div class="about-grid">
+
+        <!-- Profile Image -->
+        <div class="profile-wrapper">
+
+            <div class="profile-glow"></div>
+
+            <div class="profile-frame" id="profile-frame">
+
+                <div class="profile-image-container">
+
+                    <img
+                        src="assets/images/profile.jpeg"
+                        alt="Professional portrait of Sura Keelani"
+                        class="profile-image"
+                        loading="lazy"
+                        width="854"
+                        height="1280"
+                    >
+
+                    <div class="profile-overlay"></div>
+
+                    <span class="frame-corner top-left"></span>
+                    <span class="frame-corner top-right"></span>
+                    <span class="frame-corner bottom-left"></span>
+                    <span class="frame-corner bottom-right"></span>
+
+                    <div class="profile-indicator">
+                        <span class="status-dot"></span>
+                        PROFILE / 01
+                    </div>
+
+                </div>
+
+                <div class="profile-info">
+                    <h3>Sura Keelani</h3>
+                    <p>Data Science & Artificial Intelligence</p>
+                </div>
+
+            </div>
+
+            <div class="profile-coordinate">
+                HUMAN CURIOSITY × MACHINE INTELLIGENCE
+            </div>
+
+        </div>
+
+        <!-- About Content -->
+        <div class="about-content">
+
+            <span class="about-label">
+                &lt; HELLO, I'M SURA /&gt;
+            </span>
+
+            <h3>
+                Curiosity. Code.
+                <span class="gradient-text">Innovation.</span>
+            </h3>
+
+            <p>
+                I'm a Data Science and Artificial Intelligence
+                graduate from Yarmouk University, passionate
+                about transforming data into meaningful insights
+                and developing intelligent solutions to
+                real-world challenges.
+            </p>
+
+            <p>
+                My technical interests span machine learning,
+                deep learning, computer vision, natural language
+                processing, and robotics. I enjoy exploring
+                how technology can create accessible, innovative,
+                and impactful solutions.
+            </p>
+
+            <p>
+                I am currently expanding my knowledge in
+                Generative AI, Retrieval-Augmented Generation
+                (RAG), AI Agents, and Vector Databases,
+                with a focus on building practical AI applications.
+            </p>
+
+            <!-- Personal Information -->
+            <div class="about-details">
+
+                <div class="detail-card">
+                    <span class="detail-icon">01</span>
+                    <div>
+                        <span class="detail-label">Education</span>
+                        <h4>B.Sc. Data Science & AI</h4>
+                    </div>
+                </div>
+
+                <div class="detail-card">
+                    <span class="detail-icon">02</span>
+                    <div>
+                        <span class="detail-label">University</span>
+                        <h4>Yarmouk University</h4>
+                    </div>
+                </div>
+
+                <div class="detail-card">
+                    <span class="detail-icon">03</span>
+                    <div>
+                        <span class="detail-label">Based In</span>
+                        <h4>Jordan</h4>
+                    </div>
+                </div>
+
+                <div class="detail-card">
+                    <span class="detail-icon">04</span>
+                    <div>
+                        <span class="detail-label">Focus</span>
+                        <h4>Intelligent Systems</h4>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="about-buttons">
+
+                <a href="#projects" class="btn btn-primary">
+                    View My Work &rarr;
+                </a>
+
+                <a href="#contact" class="btn btn-secondary">
+                    Let's Connect
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+        
+<!-- Technical Skills Section -->
+<section id="skills" class="section skills-section">
+
+    <div class="section-heading">
+        <span class="section-tag">
+            02 / TECHNICAL SKILLS
+        </span>
+
+        <h2>
+            My Technology
+            <span class="gradient-text">Stack.</span>
+        </h2>
+
+        <p>The tools behind my intelligent solutions.</p>
+    </div>
+
+    <div class="skills-grid">
+
+        <!-- Programming -->
+        <article class="skill-card">
+            <div class="skill-icon">01</div>
+            <h3>Programming</h3>
+            <div class="skill-tags">
+                <span>Python</span>
+                <span>SQL</span>
+            </div>
+        </article>
+
+        <!-- Artificial Intelligence -->
+        <article class="skill-card">
+            <div class="skill-icon">02</div>
+            <h3>Artificial Intelligence</h3>
+            <div class="skill-tags">
+                <span>Machine Learning</span>
+                <span>Deep Learning</span>
+                <span>NLP</span>
+                <span>CNN</span>
+                <span>Transfer Learning</span>
+            </div>
+        </article>
+
+        <!-- AI Frameworks -->
+        <article class="skill-card">
+            <div class="skill-icon">03</div>
+            <h3>AI Frameworks</h3>
+            <div class="skill-tags">
+                <span>TensorFlow</span>
+                <span>Keras</span>
+                <span>PyTorch</span>
+                <span>Hugging Face</span>
+            </div>
+        </article>
+
+        <!-- Data Science -->
+        <article class="skill-card">
+            <div class="skill-icon">04</div>
+            <h3>Data Science</h3>
+            <div class="skill-tags">
+                <span>Pandas</span>
+                <span>NumPy</span>
+                <span>Scikit-learn</span>
+                <span>Data Preprocessing</span>
+                <span>Data Analysis</span>
+            </div>
+        </article>
+
+        <!-- Computer Vision -->
+        <article class="skill-card">
+            <div class="skill-icon">05</div>
+            <h3>Computer Vision</h3>
+            <div class="skill-tags">
+                <span>OpenCV</span>
+                <span>Image Processing</span>
+                <span>Image Classification</span>
+                <span>MobileNet</span>
+                <span>ResNet50</span>
+                <span>VGG</span>
+            </div>
+        </article>
+
+        <!-- Data Visualization -->
+        <article class="skill-card">
+            <div class="skill-icon">06</div>
+            <h3>Data Visualization</h3>
+            <div class="skill-tags">
+                <span>Matplotlib</span>
+                <span>Seaborn</span>
+                <span>Exploratory Data Analysis</span>
+            </div>
+        </article>
+
+        <!-- Development Tools -->
+        <article class="skill-card">
+            <div class="skill-icon">07</div>
+            <h3>Development Tools</h3>
+            <div class="skill-tags">
+                <span>Git</span>
+                <span>GitHub</span>
+                <span>VS Code</span>
+                <span>Google Colab</span>
+                <span>Jupyter Notebook</span>
+            </div>
+        </article>
+
+        <!-- Cybersecurity -->
+        <article class="skill-card">
+            <div class="skill-icon">08</div>
+            <h3>Cybersecurity Fundamentals</h3>
+            <div class="skill-tags">
+                <span>Kali Linux</span>
+                <span>Nmap</span>
+                <span>Wireshark</span>
+                <span>Network Security</span>
+            </div>
+        </article>
+
+    </div>
+
+    <!-- Currently Learning -->
+    <div class="learning-panel">
+
+        <div class="learning-header">
+            <span class="status-dot"></span>
+            <span>CURRENTLY EXPLORING</span>
+        </div>
+
+        <h3>
+            The Next Frontier of
+            <span class="gradient-text">AI.</span>
+        </h3>
+
+        <p>
+            Expanding my knowledge in modern AI
+            architectures and intelligent applications.
+        </p>
+
+        <div class="learning-tags">
+            <span>Generative AI</span>
+            <span>Large Language Models</span>
+            <span>RAG</span>
+            <span>AI Agents</span>
+            <span>Vector Databases</span>
+        </div>
+
+    </div>
+
+</section>
+
+
+        
+<!-- Featured Projects Section -->
+<section id="projects" class="section projects-section">
+
+    <div class="section-heading">
+
+        <span class="section-tag">
+            03 / FEATURED PROJECTS
+        </span>
+
+        <h2>
+            From Ideas to
+            <span class="gradient-text">Impact.</span>
+        </h2>
+
+        <p>
+            Exploring intelligence through real-world applications.
+        </p>
+
+    </div>
+
+    <!-- Project Filters -->
+
+    <div class="project-filters">
+
+        <button class="filter-btn active"
+                data-filter="all" aria-pressed="true">
+            All Projects
+        </button>
+
+        <button class="filter-btn"
+                data-filter="ai" aria-pressed="false">
+            Artificial Intelligence
+        </button>
+
+        <button class="filter-btn"
+                data-filter="cv" aria-pressed="false">
+            Computer Vision
+        </button>
+
+        <button class="filter-btn"
+                data-filter="robotics" aria-pressed="false">
+            Robotics
+        </button>
+
+        <button class="filter-btn"
+                data-filter="accessibility" aria-pressed="false">
+            Accessibility
+        </button>
+
+    </div>
+
+    <div class="projects-grid">
+
+        <!-- Project 01: ASL -->
+
+        <article class="project-card"
+                 data-category="ai cv accessibility">
+
+            <div class="project-image">
+
+                <img src="assets/images/projects/asl.png"
+                     alt="ASL Recognition conceptual project cover"
+                     loading="lazy">
+
+                <div class="project-overlay"></div>
+
+                <span class="project-number">01</span>
+
+                <span class="project-badge">
+                    Graduation Project
+                </span>
+
+            </div>
+
+            <div class="project-content">
+
+                <span class="project-category">
+                    COMPUTER VISION / ACCESSIBILITY
+                </span>
+
+                <h3>ASL to All Languages</h3>
+
+                <p>
+                    An AI-powered American Sign Language
+                    recognition system designed to support
+                    accessible communication through deep
+                    learning and computer vision.
+                </p>
+
+                <div class="project-tags">
+                    <span>Python</span>
+                    <span>TensorFlow</span>
+                    <span>CNN</span>
+                    <span>MobileNet</span>
+                    <span>OpenCV</span>
+                </div>
+
+                <div class="project-links">
+
+                    <a href="https://github.com/SURA-Keelani/ASL-Recognition"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="project-link">
+
+                        Source Code &#8599;
+
+                    </a>
+
+                    <span class="project-status">
+                        Academic Project
+                    </span>
+
+                </div>
+
+            </div>
+
+        </article>
+
+
+        <!-- Project 02: ROBO-CAR -->
+
+        <article class="project-card"
+                 data-category="ai cv robotics">
+
+            <div class="project-image">
+
+                <img src="assets/images/projects/robo-car.png"
+                     alt="ROBO-CAR conceptual project cover"
+                     loading="lazy">
+
+                <div class="project-overlay"></div>
+
+                <span class="project-number">02</span>
+
+                <span class="project-badge">
+                    Intelligent Robotics
+                </span>
+
+            </div>
+
+            <div class="project-content">
+
+                <span class="project-category">
+                    ROBOTICS / COMPUTER VISION
+                </span>
+
+                <h3>ROBO-CAR</h3>
+
+                <p>
+                    An intelligent robotic vehicle that
+                    recognizes traffic signs and translates
+                    visual predictions into movement decisions
+                    using a Raspberry Pi.
+                </p>
+
+                <div class="project-tags">
+                    <span>Python</span>
+                    <span>Raspberry Pi</span>
+                    <span>Computer Vision</span>
+                    <span>Deep Learning</span>
+                    <span>GPIO</span>
+                </div>
+
+                <div class="project-links">
+
+                    <span class="project-status">
+                        Robotics Project
+                    </span>
+
+                </div>
+
+            </div>
+
+        </article>
+
+
+        <!-- Project 03: AbilityHire -->
+
+        <article class="project-card"
+                 data-category="ai accessibility">
+
+            <div class="project-image">
+
+                <img src="assets/images/projects/abilityhire.png"
+                     alt="AbilityHire conceptual project cover"
+                     loading="lazy">
+
+                <div class="project-overlay"></div>
+
+                <span class="project-number">03</span>
+
+                <span class="project-badge">
+                    AI for Social Impact
+                </span>
+
+            </div>
+
+            <div class="project-content">
+
+                <span class="project-category">
+                    ARTIFICIAL INTELLIGENCE / INCLUSION
+                </span>
+
+                <h3>AbilityHire</h3>
+
+                <p>
+                    An AI-powered employment platform concept
+                    focused on supporting people with
+                    disabilities and promoting inclusive
+                    employment opportunities.
+                </p>
+
+                <div class="project-tags">
+                    <span>Artificial Intelligence</span>
+                    <span>Accessibility</span>
+                    <span>Inclusive Technology</span>
+                </div>
+
+                <div class="project-links">
+
+                    <span class="project-status">
+                        AI Project
+                    </span>
+
+                </div>
+
+            </div>
+
+        </article>
+
+
+        <!-- Project 04: EchoGen -->
+
+        <article class="project-card"
+                 data-category="ai">
+
+            <div class="project-image">
+
+                <img src="assets/images/projects/echogen.png"
+                     alt="EchoGen conceptual project cover"
+                     loading="lazy">
+
+                <div class="project-overlay"></div>
+
+                <span class="project-number">04</span>
+
+                <span class="project-badge">
+                    Artificial Intelligence
+                </span>
+
+            </div>
+
+            <div class="project-content">
+
+                <span class="project-category">
+                    ARTIFICIAL INTELLIGENCE
+                </span>
+
+                <h3>EchoGen</h3>
+
+                <p>
+                    An artificial intelligence project.
+                    Further project details and technical
+                    documentation will be added.
+                </p>
+
+                <div class="project-tags">
+                    <span>Artificial Intelligence</span>
+                </div>
+
+                <div class="project-links">
+
+                    <span class="project-status">
+                        Documentation Pending
+                    </span>
+
+                </div>
+
+            </div>
+
+        </article>
+
+    </div>
+
+    <p class="project-disclaimer">
+        Project covers are conceptual illustrations.
+    </p>
+
+    <div class="all-projects-button">
+
+        <a href="https://github.com/SURA-Keelani"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="btn btn-secondary">
+
+            Explore My GitHub &#8599;
+
+        </a>
+
+    </div>
+
+</section>
+
+
+        
+<!-- Education & Certifications -->
+<section id="education" class="section education-section">
+
+    <div class="section-heading">
+
+        <span class="section-tag">
+            04 / EDUCATION & CERTIFICATIONS
+        </span>
+
+        <h2>
+            My Learning
+            <span class="gradient-text">Journey.</span>
+        </h2>
+
+        <p>
+            A journey of curiosity, knowledge,
+            and continuous growth.
+        </p>
+
+    </div>
+
+    <!-- Academic Education -->
+
+    <div class="education-card">
+
+        <div class="education-symbol">
+            B.Sc.
+        </div>
+
+        <div class="education-content">
+
+            <span class="education-label">
+                ACADEMIC EDUCATION
+            </span>
+
+            <h3>Bachelor of Science</h3>
+
+            <h4>
+                Data Science & Artificial Intelligence
+            </h4>
+
+            <p>Yarmouk University</p>
+
+            <p>
+                Faculty of Information Technology
+                and Computer Sciences
+            </p>
+
+            <div class="education-tags">
+                <span>Jordan</span>
+                <span>Graduate</span>
+                <span>Data Science & AI</span>
+            </div>
+
+        </div>
+
+        <span class="education-decoration"
+              aria-hidden="true">
+            01
+        </span>
+
+    </div>
+
+
+    <!-- Certifications -->
+
+    <div class="certificates-heading">
+
+        <span class="section-tag">
+            PROFESSIONAL DEVELOPMENT
+        </span>
+
+        <h3>
+            Certifications &
+            <span class="gradient-text">Achievements.</span>
+        </h3>
+
+    </div>
+
+    <div class="certificates-grid">
+
+        <!-- Certificate 01 -->
+
+        <article class="certificate-card">
+
+            <div class="certificate-top">
+                <span class="certificate-icon">AI</span>
+                <span class="certificate-number">01</span>
+            </div>
+
+            <span class="certificate-category">
+                ARTIFICIAL INTELLIGENCE
+            </span>
+
+            <h3>Elements of AI for Business</h3>
+
+            <p>MinnaLearn & University of Helsinki</p>
+
+            <div class="certificate-footer">
+
+                <a href="assets/certificates/elements-of-ai.pdf"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="certificate-link">
+                    View Certificate &#8599;
+                </a>
+
+            </div>
+
+        </article>
+
+
+        <!-- Certificate 02 -->
+
+        <article class="certificate-card">
+
+            <div class="certificate-top">
+                <span class="certificate-icon">TF</span>
+                <span class="certificate-number">02</span>
+            </div>
+
+            <span class="certificate-category">
+                DEEP LEARNING
+            </span>
+
+            <h3>TensorFlow for Deep Learning</h3>
+
+            <p>DeepLearning.AI</p>
+
+            <div class="certificate-footer">
+                <span class="certificate-status">
+                    Certificate file not available
+                </span>
+            </div>
+
+        </article>
+
+
+        <!-- Certificate 03 -->
+
+        <article class="certificate-card">
+
+            <div class="certificate-top">
+                <span class="certificate-icon">DS</span>
+                <span class="certificate-number">03</span>
+            </div>
+
+            <span class="certificate-category">
+                DATA SCIENCE
+            </span>
+
+            <h3>Data Analysis with Python</h3>
+
+            <p>Crown Prince Foundation, Jordan</p>
+
+            <div class="certificate-footer">
+
+                <a href="assets/certificates/data-analysis.pdf"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="certificate-link">
+                    View Certificate &#8599;
+                </a>
+
+            </div>
+
+        </article>
+
+
+        <!-- Certificate 04 -->
+
+        <article class="certificate-card">
+
+            <div class="certificate-top">
+                <span class="certificate-icon">PY</span>
+                <span class="certificate-number">04</span>
+            </div>
+
+            <span class="certificate-category">
+                PROGRAMMING
+            </span>
+
+            <h3>Python Programming Certificate</h3>
+
+            <p>Cambridge Academy, Jordan</p>
+
+            <div class="certificate-footer">
+
+                <a href="assets/certificates/python-programming.pdf"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="certificate-link">
+                    View Certificate &#8599;
+                </a>
+
+            </div>
+
+        </article>
+
+
+        <!-- Certificate 05 -->
+
+        <article class="certificate-card">
+
+            <div class="certificate-top">
+                <span class="certificate-icon">PM</span>
+                <span class="certificate-number">05</span>
+            </div>
+
+            <span class="certificate-category">
+                PROJECT MANAGEMENT
+            </span>
+
+            <h3>Project Management for AI Projects</h3>
+
+            <p>Coursera</p>
+
+            <div class="certificate-footer">
+                <span class="certificate-status">
+                    Certificate file not available
+                </span>
+            </div>
+
+        </article>
+
+
+        <!-- Certificate 06 -->
+
+        <article class="certificate-card">
+
+            <div class="certificate-top">
+                <span class="certificate-icon">VOL</span>
+                <span class="certificate-number">06</span>
+            </div>
+
+            <span class="certificate-category">
+                VOLUNTEERING
+            </span>
+
+            <h3>Certificate of Volunteering</h3>
+
+            <p>Tech Festival, Robotna Co., Jordan</p>
+
+            <div class="certificate-footer">
+
+                <a href="assets/certificates/robotna-volunteering.pdf"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="certificate-link">
+                    View Certificate &#8599;
+                </a>
+
+            </div>
+
+        </article>
+
+    </div>
+
+
+    <!-- Continuous Learning -->
+
+    <div class="continuous-learning">
+
+        <div class="learning-header">
+            <span class="status-dot"></span>
+            CONTINUOUS LEARNING
+        </div>
+
+        <h3>
+            Never Stop Learning.
+            <span class="gradient-text">
+                Never Stop Building.
+            </span>
+        </h3>
+
+        <p>
+            Every new skill is another step toward
+            creating meaningful and intelligent technology.
+        </p>
+
+    </div>
+
+</section>
+
+
+        
+<!-- Contact Section -->
+<section id="contact" class="section contact-section">
+
+    <div class="section-heading">
+
+        <span class="section-tag">
+            05 / GET IN TOUCH
+        </span>
+
+        <h2>
+            Let's Build the Future
+            <span class="gradient-text">Together.</span>
+        </h2>
+
+        <p>
+            Open to opportunities, collaborations,
+            and innovative ideas.
+        </p>
+
+    </div>
+
+    <div class="contact-intro">
+
+        <div class="contact-indicator">
+            <span class="status-dot"></span>
+            OPEN TO OPPORTUNITIES
+        </div>
+
+        <p>
+            I'm interested in connecting with people
+            who share a passion for artificial intelligence,
+            data science, and innovative technology.
+            Let's turn ideas into meaningful solutions.
+        </p>
+
+    </div>
+
+    <!-- Contact Cards -->
+
+    <div class="contact-grid">
+
+        <!-- GitHub -->
+
+        <a href="https://github.com/SURA-Keelani"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="contact-card">
+
+            <div class="contact-icon">
+
+                <svg width="28" height="28"
+                     viewBox="0 0 24 24"
+                     fill="currentColor"
+                     aria-hidden="true">
+
+                    <path d="M12 .75a11.25 11.25 0 0 0-3.56 21.92c.56.1.77-.24.77-.54v-2.1c-3.13.68-3.79-1.33-3.79-1.33-.51-1.3-1.25-1.65-1.25-1.65-1.02-.7.08-.68.08-.68 1.13.08 1.73 1.16 1.73 1.16 1 .72 1.96.51 2.35.39.1-.73.39-1.23.71-1.51-2.5-.28-5.13-1.25-5.13-5.56 0-1.23.44-2.24 1.16-3.03-.12-.28-.5-1.43.11-2.98 0 0 .95-.3 3.1 1.16a10.8 10.8 0 0 1 5.64 0c2.15-1.46 3.1-1.16 3.1-1.16.61 1.55.23 2.7.11 2.98.72.79 1.16 1.8 1.16 3.03 0 4.32-2.63 5.27-5.14 5.55.4.35.76 1.03.76 2.08v3.65c0 .3.2.65.78.54A11.25 11.25 0 0 0 12 .75Z"/>
+
+                </svg>
+
+            </div>
+
+            <div class="contact-card-content">
+
+                <span class="contact-label">
+                    EXPLORE MY WORK
+                </span>
+
+                <h3>GitHub</h3>
+
+                <p>SURA-Keelani</p>
+
+            </div>
+
+            <span class="contact-arrow">
+                &#8599;
+            </span>
+
+        </a>
+
+
+        <!-- Location -->
+
+        <article class="contact-card">
+
+            <div class="contact-icon">
+
+                <svg width="28" height="28"
+                     viewBox="0 0 24 24"
+                     fill="none"
+                     stroke="currentColor"
+                     stroke-width="1.7"
+                     aria-hidden="true">
+
+                    <path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z"/>
+
+                    <circle cx="12" cy="10" r="3"/>
+
+                </svg>
+
+            </div>
+
+            <div class="contact-card-content">
+
+                <span class="contact-label">
+                    BASED IN
+                </span>
+
+                <h3>Jordan</h3>
+
+                <p>Connecting beyond borders.</p>
+
+            </div>
+
+        </article>
+
+    </div>
+
+
+    <!-- Downloadable Resume -->
+
+    <div class="resume-panel">
+
+        <div class="resume-glow"></div>
+
+        <div class="resume-icon">
+
+            <svg width="38" height="38"
+                 viewBox="0 0 24 24"
+                 fill="none"
+                 stroke="currentColor"
+                 stroke-width="1.5"
+                 aria-hidden="true">
+
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/>
+
+                <path d="M14 2v6h6M8 13h8M8 17h8"/>
+
+            </svg>
+
+        </div>
+
+        <div class="resume-content">
+
+            <span class="contact-label">
+                PROFESSIONAL PROFILE / PDF
+            </span>
+
+            <h3>
+                My <span class="gradient-text">Resume.</span>
+            </h3>
+
+            <p>
+                Discover my academic background,
+                technical skills, certifications,
+                and featured projects.
+            </p>
+
+        </div>
+
+        <div class="resume-actions">
+
+            <a href="assets/documents/Sura-Keelani-CV.pdf"
+               download="Sura-Keelani-CV.pdf"
+               class="btn btn-primary">
+
+                Download CV &#8595;
+
+            </a>
+
+            <a href="assets/documents/Sura-Keelani-CV.pdf"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="btn btn-secondary">
+
+                View Resume &#8599;
+
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+    </main>
+
+<!-- Main JavaScript -->
+<script type="module" src="js/main.js"></script>
+
+    
+<!-- Website Footer -->
+
+<footer class="site-footer">
+
+    <div class="footer-content">
+
+        <a href="#home"
+           class="footer-logo"
+           aria-label="Return to home">
+
+            SK<span>.</span>
+
+        </a>
+
+        <p class="footer-slogan">
+            LEARN &middot; BUILD &middot; INNOVATE
+        </p>
+
+        <p class="footer-description">
+            Turning curiosity into intelligence,
+            and ideas into innovation.
+        </p>
+
+        <div class="footer-links">
+
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#education">Education</a>
+            <a href="#contact">Contact</a>
+
+        </div>
+
+        <div class="footer-socials">
+
+            <a href="https://github.com/SURA-Keelani"
+               target="_blank"
+               rel="noopener noreferrer"
+               aria-label="GitHub profile">
+
+                GitHub &#8599;
+
+            </a>
+
+            <a href="#home"
+               aria-label="Back to top">
+
+                Back to Top &#8593;
+
+            </a>
+
+        </div>
+
+        <div class="footer-bottom">
+
+            <p>
+                Designed &amp; Developed by
+                <span>Sura Keelani</span>
+            </p>
+
+            <p>
+                &copy; <span id="footer-year">2026</span>
+                Sura Keelani. All Rights Reserved.
+            </p>
+
+        </div>
+
+    </div>
+
+</footer>
+
+
+<!-- Back to Top Button -->
+<button class="back-to-top"
+        id="back-to-top"
+        type="button"
+        aria-label="Back to top">
+
+    <svg width="22"
+         height="22"
+         viewBox="0 0 24 24"
+         fill="none"
+         stroke="currentColor"
+         stroke-width="2"
+         stroke-linecap="round"
+         stroke-linejoin="round"
+         aria-hidden="true">
+
+        <path d="M12 19V5M5 12l7-7 7 7"/>
+
+    </svg>
+
+</button>
+
+
+
+
+    
+</body>
+
+<!-- Scroll Progress Bar -->
+<div class="scroll-progress"
+     id="scroll-progress"
+     aria-hidden="true">
+</div>
+
+</html>
